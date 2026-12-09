@@ -1,20 +1,20 @@
 {
-  "name": "oft_trace",
-  "package": "oft-trace",
-  "version": "1.0.0",
-  "title": "مكتبة oft_trace — مكتبة oft_trace للغة APL للغة APL",
-  "description": "مكتبة oft_trace للغة APL. كلمات عربية للغة APL تلف حزمة oft_trace.",
-  "entry": "oft_trace_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oft-trace"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oft_trace"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oft_trace"
+ "name": "oft_trace",
+ "package": "oft-trace",
+ "version": "1.0.0",
+ "title": "مكتبة oft_trace للغة APL",
+ "description": "مكتبة oft_trace للغة APL. كلمات عربية للغة APL تلف حزمة oft_trace.",
+ "entry": "oft_trace_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oft-trace"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oft_trace"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oft_trace"
 }
